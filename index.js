@@ -18,7 +18,7 @@ app.post("/api/generate", async (req, res) => {
   try {
     const { prompt } = req.body;
 
-    // Step 1: Submit generation request
+
     const response = await axios.post(
       "https://cloud.leonardo.ai/api/rest/v1/generations",
       {
